@@ -1,0 +1,28 @@
+{
+  "name": "bot2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot 2: cross-sectional momentum rotation with a walk-forward trainer. Paper only.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "train": "node src/cli.js train",
+    "backtest": "node src/cli.js backtest",
+    "signals": "node src/cli.js signals",
+    "status": "node src/cli.js status",
+    "paper": "node src/cli.js paper",
+    "paper:tick": "node src/cli.js paper --tick",
+    "paper:check": "node src/cli.js paper --check",
+    "checkup": "node src/cli.js checkup",
+    "alert:test": "node src/cli.js checkup --notify-test",
+    "checkup:notify": "node src/cli.js checkup --notify",
+    "schedule": "node src/cli.js paper --schedule",
+    "sizing": "node tools/vol-sizing.mjs",
+    "sizing:corr": "node tools/corr-sizing.mjs",
+    "audit": "node tools/mc-audit.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,22 @@
+{
+  "name": "bluechip-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Risk-managed, daily-bar swing trading system for blue-chip stocks. Paper trading only.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scan": "node src/cli.js scan",
+    "backtest": "node src/cli.js backtest",
+    "cycle": "node src/cli.js cycle",
+    "checkup": "node src/cli.js cycle",
+    "status": "node src/cli.js status",
+    "margin": "node src/cli.js margin",
+    "daytrade": "node src/cli.js daytrade",
+    "daytrade:sweep": "node tools/daytrade-sweep.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
